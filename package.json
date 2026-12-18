@@ -1,0 +1,12 @@
+{
+  "name": "dev-utils",
+  "version": "1.0.0",
+  "description": "Lightweight zero-dependency JS/Node.js utilities for everyday full-stack development",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Mathis Roussel <mathisroussel78@gmail.com>"
+}
