@@ -5,7 +5,7 @@ A lightweight, zero-dependency JavaScript/Node.js utility collection for everyda
 ## Usage
 
 ```js
-import { slugify, safeJsonParse, chunk, debounce } from './src/index.js';
+import { slugify, safeJsonParse, chunk, debounce, deepClone } from './src/index.js';
 
 slugify('Développeur Full-Stack & Node.js!');
 // => "developpeur-full-stack-node-js"
@@ -15,6 +15,9 @@ safeJsonParse('{"ok":true}', {});
 
 chunk([1, 2, 3, 4, 5], 2);
 // => [[1, 2], [3, 4], [5]]
+
+deepClone({ nested: { ok: true } });
+// => independent deep copy
 ```
 
 ## Tests
