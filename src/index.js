@@ -58,3 +58,17 @@ export function debounce(fn, delayMs = 200) {
     timer = setTimeout(() => fn(...args), delayMs);
   };
 }
+
+/**
+ * Deeply clone a plain JS value (objects, arrays, Dates, RegExps, Maps, Sets).
+ * Uses native structuredClone when available.
+ * @template T
+ * @param {T} value
+ * @returns {T}
+ */
+export function deepClone(value) {
+  if (typeof structuredClone === 'function') {
+    return structuredClone(value);
+  }
+  return JSON.parse(JSON.stringify(value));
+}
