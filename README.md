@@ -33,3 +33,6 @@ MIT
 Contributing
 
 Pull requests are welcome.
+## Contributing
+
+Pull requests are welcome.
