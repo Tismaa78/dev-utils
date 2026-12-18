@@ -29,3 +29,7 @@ node --test
 ## License
 
 MIT
+
+Contributing
+
+Pull requests are welcome.
